@@ -2095,6 +2095,639 @@ http://181.209.37.74:8001/play/a09c/index.m3u8?token=miguel2026
 #EXTVLCOPT:network-caching=1000
 http://181.209.37.74:8001/play/a068/index.m3u8?token=miguel2026
 
+#EXTINF:11 group-title="SOPORTE ASTRA ARGENTINA 1",26 TV
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a001/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",A24
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a002/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",C5N
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a03e/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",CNN EN ESPAÑOL
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a004/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",CRONICA HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a005/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",DW
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a01u/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",LA NACION +
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a006/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",RT
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a05n/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",TN HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a032/index.m3u8
+
+
+
+#==================================================
+
+# GRUPO: SOPORTE ASTRA ARGENTINA 1 — DEPORTES
+
+#==================================================
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",AM SPORT
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a008/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",DEPORTV
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00a/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",ESPN HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00b/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",ESPN 2 HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02z/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",ESPN 3
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00d/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",ESPN 4
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00e/index.m3u8
+
+#EXTINF:11 group-title="SOPORTE ASTRA ARGENTINA 1",ESPN Premium HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00f/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",FOX SPORT 
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00g/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",FOX SPORT 2
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00h/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",FOX SPORT 3
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00i/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",TNT SPORT 
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00j/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",TYC SPORT
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00k/index.m3u8
+
+
+
+#==================================================
+
+# GRUPO: SOPORTE ASTRA ARGENTINA 1 — PELICULAS
+
+#==================================================
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",AMC
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00s/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",CINE AR
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00v/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",CINECANAL HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00w/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",CINEMAX
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00x/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",EUROPA
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a010/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",FILM & ARTS
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a038/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",HBO
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a022/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",HBO +
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a01v/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",HBO 2
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a01k/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",HBO FAMILY
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a03d/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",HBO MUNDI
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a027/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",HBO SIGNATURE
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a03i/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",HBO XTREME
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a01i/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",SONY MOVIE
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a017/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",SPACE HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a031/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",STUDIO UNIVERSAL
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a01a/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",TCM
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a01b/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",TNT HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a033/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",VOLVER
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02r/index.m3u8
+
+
+
+#==================================================
+
+# GRUPO: SOPORTE ASTRA ARGENTINA 1 — SERIES Y ENTRETENIMIENTO
+
+#==================================================
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",A&E
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00r/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",ADULTO SWIM HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a06g/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",AMC SERIE
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a015/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",AXN
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00t/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",CANAL DE LAS ESTRELLAS
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02o/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",CIUDAD MAGAZINE
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00y/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",COMEDY CENTRAL HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00z/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",E! HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a030/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",FX HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a012/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",LIFE TIME
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a013/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",SONY HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a016/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",STAR CHANNEL
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a019/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",TL NOVELAS
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02v/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",TNT NOVELAS
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02w/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",TNT SERIE
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a034/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",UNIVERSAL
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a01e/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",USA NETWORK
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a01f/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",WARNER
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a01h/index.m3u8
+
+
+
+#==================================================
+
+# GRUPO: SOPORTE ASTRA ARGENTINA 1 — AIRE / NACIONALES
+
+#==================================================
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",AMERICA HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a03w/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",EL NUEVE HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00m/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",EL TRECE
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00n/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",METRO
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a014/index.m3u8
+
+#EXTINF:11 group-title="SOPORTE ASTRA ARGENTINA 1",TELEFE HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00p/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",TV PUBLICA HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a00q/index.m3u8
+
+
+
+#==================================================
+
+# GRUPO: SOPORTE ASTRA ARGENTINA 1 — DOCUMENTALES Y CULTURA
+
+#==================================================
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",ANIMAL PLANET
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a01q/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",CANAL A
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a03j/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",DISCOVERY H&H
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02h/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",DISCOVERY HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02g/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",DISCOVERY SCIENCE
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02i/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",DISCOVERY THEATHER
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02k/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",DISCOVERY TURBO
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02j/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",DISCOVERY WORLD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02l/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",EL GOURMET
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02m/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",ENCUENTRO
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a051/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",GARAGE
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a05m/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",HGTV
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a03g/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",HISTORY 2
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a05b/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",NATGEO
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a03f/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",RURAL
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a036/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",THE HISTORY CHANNEL HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02n/index.m3u8
+
+
+
+#==================================================
+
+# GRUPO: SOPORTE ASTRA ARGENTINA 1 — INFANTILES
+
+#==================================================
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",BABY TV
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a03u/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",CARTOON NETWORK HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02x/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",DISCOVERY KIDS
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a029/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",DISNEY HD
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02a/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",DISNEY JR
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02b/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",NICK
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02e/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",NICK JR
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02c/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",PAKAPAKA
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02f/index.m3u8
+
+
+
+#==================================================
+
+# GRUPO: SOPORTE ASTRA ARGENTINA 1 — MUSICA
+
+#==================================================
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",HTV
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a037/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",MTV
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02q/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",QUIERO MUSICA
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a02s/index.m3u8
+
+
+
+#==================================================
+
+# GRUPO: SOPORTE ASTRA ARGENTINA 1 — INTERNACIONALES Y VARIOS
+
+#==================================================
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",EWTN
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a01x/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",RAI
+
+#EXTVLCOPT:network-caching=1000
+
+http://181.209.38.115:8000/play/a05d/index.m3u8
+
+#EXTINF:0 group-title="SOPORTE ASTRA ARGENTINA 1",TVE
+
+#EXTVLCOPT:network-caching=1000
+
+
+
+
+
+
+
+
 BRASIL
 
 #EXTM3U
